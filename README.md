@@ -4,3 +4,12 @@
 * git log
 * git init
 * git config
+_Текст курсивом_
+**Жирный текст**
+
+```python
+if x > 0:
+       print (x)
+else:
+       print ('Hello, World!')
+```
